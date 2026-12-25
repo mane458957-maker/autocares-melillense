@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Autocares Melillense — Alquiler de autocares en Elche desde 1975</title>
+<meta name="description" content="Autocares y microbuses con conductor en Elche (Alicante): transporte escolar, excursiones, bodas, congresos y equipos deportivos por España y Europa.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-6 -46 150 150'%3E%3Cpath fill='%23dc281e' d='M12 0H27V30H59V51H36a8 8 0 0 0-16 0H10Q0 51 0 40L5 8Q6 0 12 0z'/%3E%3Cpath fill='%237d7d7d' d='M30 0H128Q138 0 138 10V51H131a8 8 0 0 0-16 0H110V26H98V51H70V26H30z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="0 0 138 51"><path fill="#dc281e" d="M12 0H27V30H59V51H36a8 8 0 0 0-16 0H10Q0 51 0 40L5 8Q6 0 12 0z"/><path fill="currentColor" d="M30 0H128Q138 0 138 10V51H131a8 8 0 0 0-16 0H110V26H98V51H70V26H30z"/></symbol>
+<symbol id="chev" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+</defs></svg>
+
+<div class="loader" aria-hidden="true"><div class="half top"></div><div class="half bottom"></div><div class="loader-in"><svg><use href="#logo"/></svg><span class="count">000</span></div></div>
+
+<header class="header">
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="Autocares Melillense, inicio"><svg><use href="#logo"/></svg>melillense</a>
+    <nav class="nav" aria-label="Principal">
+      <button data-menu="0" aria-expanded="false">Servicios<svg><use href="#chev"/></svg></button>
+      <button data-menu="1" aria-expanded="false">Flota<svg><use href="#chev"/></svg></button>
+      <button data-menu="2" aria-expanded="false">Seguridad<svg><use href="#chev"/></svg></button>
+      <a href="#empresa">Empresa</a><a href="#contact">Contacto</a>
+    </nav>
+    <div class="ctas"><a class="btn lime" href="#contact">Pedir<br>precio</a><a class="btn white" href="#flota">Ver<br>flota</a><a class="btn grey" href="tel:+34965456947" aria-label="Llamar al 965 45 69 47">965 45<br>69 47</a></div>
+    <button class="burger" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i></button>
+  </div>
+  <div class="drop" id="drop"><div class="drop-l"></div><div class="drop-r"></div></div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-pin">
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div class="hero-text">
+      <h1 data-type>Tu viaje empieza aquí, en Elche.</h1>
+      <h2 data-type class="team-t">El equipo de Elche también viaja con nosotros.</h2>
+      <h2 data-type>Autocares de hasta 68 plazas, con conductores de confianza…</h2>
+      <h2 data-type>para recorrer España y Europa.</h2>
+    </div>
+    <p class="scroll-hint mono">Desliza para arrancar<i></i></p>
+  </div>
+  <div class="notch-sheet" data-shape="hero"></div>
+</section>
+
+<section class="logos-sec">
+  <h2 class="h-xl reveal">Todo lo que hace<br>cómodo un viaje largo</h2>
+  <div class="grid-wall" data-cols="5" data-rows="2" id="wall1"></div>
+</section>
+
+<section class="products wrap" id="flota">
+  <h2 class="h-xl reveal">Un autocar para<br>cada grupo.</h2>
+  <div class="cards">
+    <article class="card"><p class="mono eyebrow">28 a 40 plazas</p><h3>Microbuses</h3><p>Ágiles y cómodos para grupos pequeños, transfers, bodas y salidas de un día.</p><div class="pic"><img src="assets/img/img_4646-scaled.jpg" alt="Microbús gris de Autocares Melillense" loading="lazy"></div><a class="cbtn" href="#contact">Pedir presupuesto</a></article>
+    <article class="card"><p class="mono eyebrow">54 a 59 plazas</p><h3>Autocares estándar</h3><p>El formato más versátil: colegios, excursiones, congresos y circuitos de varios días.</p><div class="pic"><img src="assets/img/img_3622-scaled.jpg" alt="Autocar estándar de Autocares Melillense" loading="lazy"></div><a class="cbtn" href="#contact">Pedir presupuesto</a></article>
+    <article class="card"><p class="mono eyebrow">68 plazas</p><h3>Gran capacidad</h3><p>Todo el grupo en un solo vehículo. También hay autocares VIP y adaptados a personas con movilidad reducida.</p><div class="pic"><img src="assets/img/58fd13c3-adaa-42a6-9815-63.jpg" alt="Autocar de 68 plazas junto a un campo de amapolas" loading="lazy"></div><a class="cbtn" href="#contact">Pedir presupuesto</a></article>
+  </div>
+</section>
+
+<section class="intro"><p class="kicker">Asistente de viaje</p><h2 class="h-xl reveal">¿Qué autocar necesitas?</h2></section>
+
+<section class="calc wrap" id="calculator">
+  <form class="calc-l" onsubmit="return false">
+    <p class="kicker">Tu grupo</p><h2 class="h-m">Cuéntanos tu viaje:</h2>
+    <div class="fields">
+      <label>Personas<input type="number" min="1" max="680" name="pax" value="52"></label>
+      <label>Con movilidad reducida<input type="number" min="0" max="50" name="pmr" value="0"></label>
+      <label>Salida<input type="text" name="from" placeholder="Elche" class="txt"></label>
+      <label>Destino<input type="text" name="to" placeholder="Pirineos" class="txt"></label>
+      <label class="full">Nivel de confort<select name="level"><option value="std">Estándar</option><option value="vip">VIP: mesas de juego, cafetera, TV y WC</option></select></label>
+    </div>
+    <label class="range">Horas de conducción al día: <output id="o-hours">6 h</output><input type="range" min="1" max="14" value="6" name="hours"></label>
+    <div class="ticks"><span>CORTO</span><span>MEDIO</span><span>MÁS DE 9 H</span></div>
+  </form>
+  <div class="calc-r" data-shape="calc" aria-live="polite">
+    <p class="big1">Te recomendamos <span>para tu grupo</span></p>
+    <p class="total" id="o-name"></p>
+    <p class="est" id="o-note"></p>
+    <svg class="curve" viewBox="0 0 630 60" preserveAspectRatio="none"><path d="M0 40C25 20 45 4 80 4H630" fill="none" stroke="#f2c521" stroke-opacity=".4"/></svg>
+    <p class="cat">Resumen orientativo:</p>
+    <dl><div><dt>Plazas disponibles <span>(hasta)</span></dt><dd><output id="o-cap">0</output></dd></div>
+    <div><dt>Plazas libres <span>(hasta)</span></dt><dd><output id="o-free">0</output></dd></div>
+    <div><dt>Conductores <span>(dos por vehículo si superas 9 h)</span></dt><dd><output id="o-drv">0</output></dd></div></dl>
+    <div class="more"><h3>¿Te encaja?</h3><p>Preparamos un correo con estos datos para que nos pidas un presupuesto sin compromiso.</p>
+      <div><button type="button" class="submit mono" id="ask">Pedir precio</button><a class="submit mono" style="background:rgba(255,255,255,.16)" href="tel:+34965456947">Llamar</a></div></div>
+  </div>
+</section>
+
+<section class="intro tall" id="why"><p class="kicker">Por qué Melillense</p><h2 class="h-xl reveal">Viajar tranquilo<br>también se prepara</h2><p class="lead">Detrás de cada salida hay una flota con mantenimiento preventivo, conductores que siguen formándose y un equipo que planifica el recorrido contigo.</p></section>
+
+<section class="steps">
+  <div class="steps-l">
+    <div class="step"><h3 data-scrub>Listos antes de salir</h3><p data-scrub>Mantenimiento preventivo de toda la flota y vehículos con frenos ABS, ASR, control de estabilidad ESP, limitador de velocidad y arcos de seguridad.</p></div>
+<div class="step"><h3 data-scrub>Rutas hechas a tu medida</h3><p data-scrub>Estudiamos cada recorrido, sus paradas y sus horarios. Es lo que hacemos cada día con el transporte escolar desde 1978.</p></div>
+<div class="step"><h3 data-scrub>De Elche a toda Europa</h3><p data-scrub>Conductores en formación continua, viajes nacionales e internacionales, y sistemas que reducen las emisiones de humos.</p></div>
+<div class="step"><h3 data-scrub>Un sitio para cada persona</h3><p data-scrub>Hasta 68 plazas, vehículos con plataforma elevadora para sillas de ruedas y personal de apoyo para quien lo necesite.</p></div>
+<div class="step-n mono" aria-hidden="true">0<span class="roll"><i>1</i><i>2</i><i>3</i><i>4</i></span></div>
+  </div>
+  <div class="steps-r"><div class="panel" data-shape="panel"><canvas id="wire" aria-hidden="true"></canvas></div></div>
+</section>
+
+<section class="platform" id="platform">
+  <div class="intro slim"><p class="kicker">Servicios</p><h2 class="h-l reveal">Del colegio a los Pirineos</h2><p class="lead">Transporte de viajeros para centros escolares, empresas, clubes y particulares, dentro y fuera de España.</p></div>
+  <div class="tabs-row"><div class="tabs" id="ptabs" role="group" aria-label="Servicios"><button class=on>Transporte escolar</button><button>Servicio discrecional</button><button>Universitario</button><button>Congresos y bodas</button><button>Equipos deportivos</button><button>Elche – Matola</button></div>
+  <div class="arrows"><button aria-label="Anterior" id="prev"><svg><use href="#chev"/></svg></button><button aria-label="Siguiente" id="next"><svg><use href="#chev"/></svg></button></div></div>
+  <div class="track-v"><div class="track">
+<article class="slide on"><img src="assets/img/kjj-scaled.jpg" alt="" loading="lazy"><p class="mono">Transporte escolar</p><h3>Puntuales en cada parada, desde 1978</h3><p class="d">Diseñamos rutas a medida para llevar a los alumnos de casa al centro escolar. Conductores con experiencia y vehículos equipados para que lleguen seguros y a su hora.</p><a class="btn white" href="#contact">Presupuesto</a></article>
+<article class="slide"><img src="assets/img/68pax3-1600x900.jpg" alt="" loading="lazy"><p class="mono">Servicio discrecional</p><h3>Excursiones y circuitos por España y Europa</h3><p class="d">Clubes y peñas, colegios, asociaciones, tercera edad, visitas turísticas o traslados puntuales. Dinos adónde y nosotros ponemos el autocar.</p><a class="btn white" href="#contact">Presupuesto</a></article>
+<article class="slide dark"><img src="assets/img/photo-2026-05-29-12-34-38.jpg" alt="" loading="lazy"><p class="mono">Universitario</p><h3>De la Vega Baja a la Universidad de Alicante</h3><p class="d">Ruta desde San Fulgencio, Rojales, Benijófar, Formentera, Heredades, Almoradí, Dolores y Catral. También viajes de fin de curso.</p><a class="btn white" href="#contact">Presupuesto</a></article>
+<article class="slide green"><img src="assets/img/54pax-1600x900-1-1200x700.jpg" alt="" loading="lazy"><p class="mono">Congresos y bodas</p><h3>Tus invitados, donde toca y cuando toca</h3><p class="d">Estudiamos las necesidades de tu evento, planificamos los horarios y coordinamos todos los traslados, sea cual sea su tamaño.</p><a class="btn white" href="#contact">Presupuesto</a></article>
+<article class="slide"><img src="assets/img/img_3642-scaled.jpg" alt="" loading="lazy"><p class="mono">Equipos deportivos</p><h3>Más de 30 años viajando con deportistas</h3><p class="d">Fútbol, baloncesto, rugby, voleibol, natación… Autocares VIP para trayectos largos y la posibilidad de personalizar el bus de tu equipo.</p><a class="btn white" href="#contact">Presupuesto</a></article>
+<article class="slide dark"><img src="assets/img/68plazas4.jpg" alt="" loading="lazy"><p class="mono">Elche – Matola</p><h3>Línea regular Elche – Matola</h3><p class="d">También conectamos Elche con Matola en servicio regular. Llámanos para conocer horarios y paradas.</p><a class="btn white" href="#contact">Presupuesto</a></article>
+  </div></div>
+</section>
+
+<section class="team" id="equipo" data-shape="quote">
+  <svg class="pitch" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g pathLength="1"><path pathLength="1" d="M720 0V900"/><circle pathLength="1" cx="720" cy="450" r="190"/><path pathLength="1" d="M0 190H250V710H0"/><path pathLength="1" d="M0 320H100V580H0"/><path pathLength="1" d="M250 360a120 120 0 0 1 0 180"/><path pathLength="1" d="M1440 190H1190V710H1440"/><path pathLength="1" d="M1440 320H1340V580H1440"/><path pathLength="1" d="M1190 360a120 120 0 0 0 0 180"/></g></svg>
+  <div class="team-in wrap">
+    <div class="team-l"><div class="crest"><img src="assets/img/elche-cf.svg" alt="Escudo del Elche CF" width="500" height="614"><p class="mono">Transportista oficial<br>del Elche CF</p></div><h2 class="h-l reveal">El autocar del<br>equipo de Elche</h2>
+      <p class="d">Cuando el equipo sale a jugar, viaja con Melillense. Y tu club puede viajar igual, con más de 30 años de experiencia llevando deportistas.</p>
+      <ul><li>Autocares VIP para trayectos largos</li><li>Autobús personalizado para tu club</li><li>Por partido o para toda la temporada</li></ul>
+      <a class="btn white" href="#contact" id="team-cta">Viaja como el equipo</a></div>
+    <figure><img src="assets/img/autocar-elche.webp" width="768" height="501" alt="Autocar de Melillense con los colores y el escudo del Elche CF" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="logos-sec b" id="empresa"><p class="kicker">La empresa</p><h2 class="h-xl reveal">Dedicados a llevarte<br>desde 1975</h2><div class="grid-wall big" data-cols="5" data-rows="1" id="wall2"></div></section>
+
+<section class="quote" data-shape="quote"><img src="assets/img/photo-2026-05-29-12-35-88.jpg" alt="" loading="lazy"><div><blockquote>Medalla al Mérito en el Transporte</blockquote><p>Concedida por FENEBÚS en octubre de 2015</p><p class="small">Distintivo Compromiso de Calidad Turística</p></div></section>
+
+<section class="contact wrap" id="contact">
+  <h2 class="h-l" data-scrub="lime">Dinos adónde vas<br>y preparamos el autocar</h2>
+  <div class="contact-g"><div><p class="t">Escríbenos con los datos de tu viaje y te responderemos lo antes posible:</p><ul><li>Presupuesto sin compromiso</li><li>Servicios sueltos o de temporada</li><li>España y Europa</li></ul>
+    <p class="direct"><a href="tel:+34965456947">965 45 69 47</a><a href="mailto:info@autocaresmelillense.com">info@autocaresmelillense.com</a></p>
+    <div class="offices"><p><b>Oficinas centrales</b>C/ Martín y Soler, 20<br>Elche Parque Industrial<br>03203 Elche (Alicante)</p><p><b>Estación de Elche</b>Avda. del Alcalde Vicente Quiles, 8<br>03202 Elche (Alicante)</p></div></div>
+  <form class="cform">
+    <label>Nombre y apellidos *<input name="nombre" required autocomplete="name"></label><label>Teléfono<input name="telefono" type="tel" autocomplete="tel"></label>
+    <label>Email *<input name="email" type="email" required autocomplete="email"></label><label>Eres *<select name="cliente" required><option value="">Selecciona</option><option>Particular</option><option>Empresa</option></select></label>
+    <label class="full">Tipo de servicio *<select name="servicio" required><option value="">Selecciona</option><option>Transporte escolar</option><option>Servicio discrecional</option><option>Transporte universitario</option><option>Congresos y bodas</option><option>Equipos deportivos</option><option>Línea regular</option></select></label>
+    <label class="full">Mensaje *<textarea name="mensaje" required placeholder="Fecha, salida, destino y número de personas"></textarea></label>
+    <label class="full check"><input type="checkbox" required><span>He leído y acepto la <a href="https://autocaresmelillense.com/politica-de-privacidad/">política de privacidad</a>. *</span></label>
+    <button class="submit mono full">Preparar correo</button></form></div>
+</section>
+
+<section class="faq wrap" id="faq"><div><h2 class="h-s">Preguntas frecuentes</h2><p>Lo que conviene saber antes de contratar un autocar.</p></div>
+  <div><div class="tabs" id="ftabs" role="group" aria-label="Temas"><button class="on">Contratar</button><button>Seguridad</button><button>A bordo</button><button>Universidad</button></div><div id="acc"></div></div></section>
+</main>
+
+<footer class="footer" data-shape="footer">
+  <svg class="circuit" viewBox="0 0 1440 1075" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <h2 class="h-xl">¿Subes?<br>Te llevamos.</h2><a class="btn ghost" href="#contact">Pedir presupuesto</a>
+  <div class="foot wrap"><div><a class="brand" href="#top"><svg><use href="#logo"/></svg>melillense</a></div>
+  <div><p class="mono">Servicios</p><a href="#platform">Escolar</a><a href="#platform">Discrecional</a><a href="#platform">Congresos y bodas</a><a href="#platform">Deportes</a></div>
+  <div><p class="mono">Flota</p><a href="#flota">Microbuses</a><a href="#flota">Estándar</a><a href="#flota">68 plazas</a><a href="#calculator">¿Cuál necesito?</a></div>
+  <div><p class="mono">Contacto</p><a href="tel:+34965456947">965 45 69 47</a><a href="mailto:info@autocaresmelillense.com">info@autocaresmelillense.com</a><a class="addr mut" href="https://goo.gl/maps/UCM8CXCgUtHBiw497">C/ Martín y Soler, 20<br>03203 Elche (Alicante)</a></div></div>
+  <p class="legal wrap"><span>© La Melillense S.L.</span><a href="https://autocaresmelillense.com/aviso-legal/">Aviso legal</a><a href="https://autocaresmelillense.com/politica-de-privacidad/">Privacidad</a><a href="https://autocaresmelillense.com/politica-de-cookies/">Cookies</a></p>
+</footer>
+<script src="assets/app.js"></script>
+</body></html>

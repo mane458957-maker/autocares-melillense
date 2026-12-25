@@ -1,0 +1,1 @@
+{"name":"yard-homepage","private":true,"scripts":{"build":"esbuild src/main.js --bundle --minify --format=iife --loader:.png=dataurl --outfile=assets/app.js"},"dependencies":{"@fontsource-variable/geist-mono":"^6.0.0","@fontsource-variable/inter-tight":"^6.0.0","esbuild":"^0.28.2","lenis":"^1.1.18","three":"^0.170.0"}}
